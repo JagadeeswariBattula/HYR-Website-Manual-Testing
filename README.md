@@ -1,4 +1,4 @@
-# HYR Website Manual Testing Project
+#Website Manual Testing Project
 
 ## Project Overview
 Manual testing of the HYR Tutorials website.
