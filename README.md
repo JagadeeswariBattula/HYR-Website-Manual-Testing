@@ -1,7 +1,7 @@
 #Website Manual Testing Project
 
 ## Project Overview
-Manual testing of the HYR Tutorials website.
+Manual testing of the website.
 
 Website: https://beta.hyrtutorials.com/
 
